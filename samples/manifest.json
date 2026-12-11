@@ -1,0 +1,156 @@
+[
+  {
+    "id": "Abuse001",
+    "title": "Abuse001_x264",
+    "file": "Abuse001_x264.mp4",
+    "label": "Abuse",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Arrest014",
+    "title": "Arrest014_x264",
+    "file": "Arrest014_x264.mp4",
+    "label": "Arrest",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Arrest028",
+    "title": "Arrest028_x264",
+    "file": "Arrest028_x264.mp4",
+    "label": "Arrest",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Arson010",
+    "title": "Arson010_x264",
+    "file": "Arson010_x264.mp4",
+    "label": "Arson",
+    "fps": 30.0,
+    "gt_frames": [
+      [
+        885,
+        1230
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Assault003",
+    "title": "Assault003_x264",
+    "file": "Assault003_x264.mp4",
+    "label": "Assault",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Burglary008",
+    "title": "Burglary008_x264",
+    "file": "Burglary008_x264.mp4",
+    "label": "Burglary",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Explosion014",
+    "title": "Explosion014_x264",
+    "file": "Explosion014_x264.mp4",
+    "label": "Explosion",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Fighting015",
+    "title": "Fighting015_x264",
+    "file": "Fighting015_x264.mp4",
+    "label": "Fighting",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Normal_Videos_019",
+    "title": "Normal_Videos_019_x264",
+    "file": "Normal_Videos_019_x264.mp4",
+    "label": "Normal",
+    "fps": 30.0,
+    "gt_frames": [],
+    "split": "test"
+  },
+  {
+    "id": "Normal_Videos_603",
+    "title": "Normal_Videos_603_x264",
+    "file": "Normal_Videos_603_x264.mp4",
+    "label": "Normal",
+    "fps": 30.0,
+    "gt_frames": [],
+    "split": "test"
+  },
+  {
+    "id": "RoadAccidents014",
+    "title": "RoadAccidents014_x264",
+    "file": "RoadAccidents014_x264.mp4",
+    "label": "RoadAccidents",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Robbery009",
+    "title": "Robbery009_x264",
+    "file": "Robbery009_x264.mp4",
+    "label": "Robbery",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Shooting009",
+    "title": "Shooting009_x264",
+    "file": "Shooting009_x264.mp4",
+    "label": "Shooting",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Shoplifting020",
+    "title": "Shoplifting020_x264",
+    "file": "Shoplifting020_x264.mp4",
+    "label": "Shoplifting",
+    "fps": 30.0,
+    "gt_frames": [
+      [
+        2340,
+        2460
+      ]
+    ],
+    "split": "test"
+  },
+  {
+    "id": "Stealing021",
+    "title": "Stealing021_x264",
+    "file": "Stealing021_x264.mp4",
+    "label": "Stealing",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  },
+  {
+    "id": "Vandalism003",
+    "title": "Vandalism003_x264",
+    "file": "Vandalism003_x264.mp4",
+    "label": "Vandalism",
+    "fps": 30.0,
+    "gt_frames": null,
+    "split": "train"
+  }
+]

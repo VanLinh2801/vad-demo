@@ -1,0 +1,80 @@
+/* Bảng màu. Quy ước: đỏ (--alarm) chỉ dùng cho bất thường, xanh lá (--gt) chỉ dùng cho
+ * ground truth, vàng (--thr) chỉ dùng cho ngưỡng. Phần còn lại của giao diện là thang xám + mực. */
+:root {
+  --font: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --mono: "IBM Plex Mono", Consolas, monospace;   /* chỉ dùng cho timecode */
+  --r: 5px;
+  --r-lg: 8px;
+  --nav-w: 224px;
+  /* thanh bên luôn tối */
+  --rail: #15181c;
+  --rail-ink: #e6e8eb;
+  --rail-ink-2: #9aa3ae;
+  --rail-hover: rgba(255, 255, 255, 0.06);
+  --rail-active: rgba(255, 255, 255, 0.1);
+  --rail-accent: #7aa2f0;
+}
+
+html[data-theme="light"] {
+  color-scheme: light;
+  --bg: #eef0f3;
+  --accent: #2f5fa7;
+  --strip: #dde1e6;
+  --card-shadow: 0 1px 2px rgba(22, 25, 29, 0.05);
+  --panel: #ffffff;
+  --panel-2: #f5f6f8;
+  --hover: #eef0f3;
+  --line: #d8dce1;
+  --line-strong: #c2c8cf;
+  --ink: #16191d;
+  --ink-2: #4f5762;
+  --ink-3: #848c97;
+  --btn: #16191d;
+  --btn-ink: #ffffff;
+  --focus: #3d6fd6;
+  --alarm: #c8321f;
+  --alarm-bg: #fbe9e6;
+  --alarm-band: rgba(200, 50, 31, 0.11);
+  --gt: #2a8656;
+  --gt-bg: #e4f3ea;
+  --thr: #b87a10;
+  --series-1: #2f5fa7;
+  --series-2: #17867f;
+  --series-3: #7150b0;
+  --series-4: #8a7a12;
+  --grid: rgba(22, 25, 29, 0.07);
+  --pop-shadow: 0 8px 24px rgba(22, 25, 29, 0.14), 0 0 0 1px rgba(22, 25, 29, 0.06);
+  --video-bg: #1b1e22;
+}
+
+html[data-theme="dark"] {
+  color-scheme: dark;
+  --bg: #1a1d21;
+  --accent: #7aa2f0;
+  --strip: #353a42;
+  --card-shadow: none;
+  --panel: #212429;
+  --panel-2: #25292e;
+  --hover: #2a2f35;
+  --line: #31363d;
+  --line-strong: #414851;
+  --ink: #e6e8eb;
+  --ink-2: #a9b0ba;
+  --ink-3: #7a828d;
+  --btn: #e6e8eb;
+  --btn-ink: #17191c;
+  --focus: #7aa2f0;
+  --alarm: #ff5d48;
+  --alarm-bg: rgba(255, 93, 72, 0.14);
+  --alarm-band: rgba(255, 93, 72, 0.15);
+  --gt: #4cc48a;
+  --gt-bg: rgba(76, 196, 138, 0.14);
+  --thr: #e2a63c;
+  --series-1: #7aa2f0;
+  --series-2: #43c2b7;
+  --series-3: #b096ec;
+  --series-4: #cbbd4a;
+  --grid: rgba(255, 255, 255, 0.06);
+  --pop-shadow: 0 10px 28px rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.06);
+  --video-bg: #000;
+}

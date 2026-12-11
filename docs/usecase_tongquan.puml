@@ -1,0 +1,30 @@
+@startuml
+left to right direction
+actor "Người dùng" as U
+rectangle "Web demo phát hiện bất thường" {
+  usecase "Tải video lên" as UC1
+  usecase "Chọn video có sẵn" as UC2
+  usecase "Phân tích video" as UC3
+  usecase "Xem kết quả phân tích" as UC4
+  usecase "Xem lịch sử" as UC5
+  usecase "So sánh mô hình" as UC6
+  usecase "Xuất báo cáo" as UC7
+  usecase "Chỉnh ngưỡng và nhánh điểm" as E1
+  usecase "Nhập ground truth" as E2
+  usecase "Chạy lại" as E3
+  usecase "Xoá lần chạy" as E4
+  usecase "Xoá phiên so sánh" as E5
+}
+U --> UC1
+U --> UC2
+U --> UC3
+U --> UC4
+U --> UC5
+U --> UC6
+U --> UC7
+E1 .> UC4 : <<extend>>
+E2 .> UC4 : <<extend>>
+E3 .> UC4 : <<extend>>
+E4 .> UC5 : <<extend>>
+E5 .> UC6 : <<extend>>
+@enduml

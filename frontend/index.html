@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VadCLIP · Phát hiện bất thường trong video</title>
+  <script>
+    // áp theme trước khi vẽ trang để không bị nháy
+    (function () {
+      var t = null; try { t = localStorage.getItem("vad-theme"); } catch (e) {}
+      if (!t) t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/app.css" />
+  <script src="vendor/chart.umd.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <aside class="nav" id="nav">
+      <a class="brand" href="#/">
+        <svg class="brand-mark" viewBox="0 0 40 28" aria-hidden="true">
+          <line x1="2" y1="11" x2="38" y2="11" class="bm-thr" />
+          <polyline points="2,22 8,21 12,23 16,20 19,19 22,4 25,17 28,21 33,20 38,22" class="bm-line" />
+          <circle cx="22" cy="4" r="2.4" class="bm-peak" />
+        </svg>
+        <span class="brand-text">VadCLIP Demo<small>Phát hiện bất thường</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#/" data-route="analyze"><i class="ic ic-scan"></i>Phân tích</a>
+        <a href="#/history" data-route="history"><i class="ic ic-list"></i>Lịch sử</a>
+        <a href="#/compare" data-route="compare"><i class="ic ic-compare"></i>So sánh</a>
+        <a href="#/samples" data-route="samples"><i class="ic ic-film"></i>Video mẫu</a>
+      </nav>
+      <div class="nav-foot">UCF-Crime, 14 lớp</div>
+    </aside>
+
+    <div class="content">
+      <header class="topbar">
+        <div class="crumbs" id="crumbs"></div>
+        <div class="top-actions">
+          <button class="btn ghost sm" id="btn-tour">Hướng dẫn</button>
+          <button class="icon-btn" id="btn-theme" title="Chuyển sáng / tối" aria-label="Chuyển sáng tối">
+            <i class="ic ic-sun"></i><i class="ic ic-moon"></i>
+          </button>
+        </div>
+      </header>
+      <main class="view" id="view"></main>
+    </div>
+  </div>
+  <div class="toast-host" id="toasts"></div>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

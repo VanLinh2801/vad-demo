@@ -1,0 +1,14 @@
+[
+  {"key": "model_ucf", "file": "model_ucf.pth", "kind": "vadclip",
+   "name": "VadCLIP gốc",
+   "description": "Checkpoint gốc của VadCLIP, dùng làm baseline."},
+  {"key": "p5_weighted_prompts", "file": "vadclip_p5_weighted_prompts.pth", "kind": "multi_prompt",
+   "name": "P5 – 5 prompt có trọng số",
+   "description": "Mục 4.4.1: mỗi lớp 5 prompt kèm trọng số, gộp bằng weighted log-sum-exp. AUC1 87,27, mAP 7,62.",
+   "prompt_bank": "ucf_weighted_class_prompts.json", "prompt_mode": "manual_caption"},
+  {"key": "temporal_cnn_k3", "file": "vadclip_temporal_cnn_k3.pth", "kind": "temporal_cnn",
+   "name": "Temporal CNN k=3",
+   "description": "Mục 4.4.2: Temporal CNN hai khối, kernel 3, kernel response, top-k. AUC1 85,43, mAP 9,11.",
+   "cnn_architecture": "two_block", "kernel_size": 3, "score_mode": "kernel_response",
+   "hidden_width": 128, "projection_width": 128, "use_residual": true}
+]

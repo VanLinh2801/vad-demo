@@ -1,0 +1,8 @@
+# Chỉ để chạy giao diện ở chế độ mock (máy không GPU, chưa có checkpoint)
+fastapi[standard]>=0.115
+python-multipart
+opencv-python-headless>=4.8
+numpy
+sqlmodel>=0.0.50
+scikit-learn
+openpyxl

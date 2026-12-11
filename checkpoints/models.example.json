@@ -1,0 +1,6 @@
+[
+  {"key": "vadclip_goc", "file": "model_ucf.pth", "name": "VadCLIP gốc (checkpoint tác giả)", "kind": "vadclip",
+   "description": "AUC1 88,02% trên UCF-Crime"},
+  {"key": "ch3_best", "file": "ch3_best.pth", "name": "Cải tiến Chương 3", "kind": "vadclip", "strict": false,
+   "description": "Ví dụ: checkpoint tốt nhất của Chương 3"}
+]

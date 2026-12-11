@@ -1,0 +1,12 @@
+-r requirements-mock.txt
+# Chạy VadCLIP thật
+torch>=2.1
+torchvision
+packaging
+scipy
+ftfy
+regex
+tqdm
+pandas
+pytest
+httpx

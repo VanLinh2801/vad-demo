@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+third_party/
+checkpoints/*.pth
+samples/*.mp4
+samples/*.webm
+samples/results/
+.venv/
+samples.zip
+*.part
